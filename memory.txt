@@ -1,0 +1,12 @@
+Memory size: 65,535 bytes (~64 binary KB)
+0x0000 - 0x000FF: Zero page 
+0x0100 - 0x001FF: Stack
+0x0200 - 0x07FFF: General purpose RAM
+0xA000: 6850 control address
+0xA001: 6850 data address
+0xC000 - 0xFFF9: ROM
+0xFFFA - 0xFFFB: Non-maskable interrupt vector
+0xFFFC - 0xFFFD: Program start vector / Reset vector
+0xFFFE - 0xFFFF: Maskable interrupt vector / Interrupt request vector
+
+NOTE: All undefined memory will be 0xAA on read and keep value on write
